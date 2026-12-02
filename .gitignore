@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ArcGIS / ArcPy
+*.shp.xml
+*.lock
+*.mxd~
+.gdb/
+.sde/
+
+# 系统缓存
+.DS_Store
+Thumbs.db
