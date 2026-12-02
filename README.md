@@ -14,4 +14,12 @@ GEE、Landsat 8、NDWI、ArcPy、Python2.7、Tkinter
 
 ## 备注
 影像不入库，程序自动从GEE下载至本地D:\Yangze_Data。
-配套毕业论文：基于GEE和ArcGIS的长江入海口水体变化遥感监测系统设计与实现
+
+## 运行说明
+1. 环境：Python2.7，安装依赖
+```bash
+pip install -r requirements.txt
+2. 提前配置 Google Earth Engine 账号授权
+3. 运行主程序：python src/ndwi_system.py
+4. 打开 Tkinter 图形界面，设置研究区、时间范围，执行水体提取与时序分析
+5. arcgis_tool_py27.py 在 ArcGIS 环境中调用，完成后处理、面积统计
